@@ -1,0 +1,43 @@
+# Amazon Operations Summary
+
+Here is the final summary of my work in Amazon operations, roughly divided into the following chapters:
+
+1.  What I Did in This Job
+2.  My Thoughts on This Job
+3.  The Direction of This Industry
+
+![Figure: Screenshot of the Python desktop application for optimizing workflow](assets/images/amazon-software.jpg "width=590")
+
+## 1\. What I Did
+
+I started on June 30, 2024, and left on June 30, 2025, working for exactly one year.
+
+What's worth mentioning from this year are the two times I received a bonus:
+
+  * **First Place in Monthly Sales Growth:** In November, the sales for a listing of women's plaid trousers grew to ten thousand US dollars very quickly. As I recall, the sales for this listing in October were only around $1,000. I received an 800 RMB bonus for this.
+  * **Optimizing Workflow:** Part of this job involved repeatedly using an Excel file to generate product listing templates. This file contained complex formulas and took a lot of time to run. After starting, I studied this Excel file, and once I understood the logic chain, I created a Python desktop application. This optimized the generation process from 20-30 minutes down to under 5 minutes, earning me a 500 RMB bonus.
+
+## 2\. Thoughts on This Job
+
+The process from listing a product to it becoming a bestseller has a great deal of randomness. White-label products (low-price, no-brand, ordinary quality) have no brand recognition and rely heavily on the number of listings. There isn't a set of steps you can follow to guarantee a listing will become a hit. However, among the many employees doing product seeding, some consistently perform better than others. This suggests that there might indeed be methods to make some listings more likely to get orders than others.
+
+Handling advertising and keywords is a critical step in getting traffic for a product:
+
+  * **Advertising:** Enabled in the Amazon Seller Central, it's mainly divided into manual and automatic campaigns, which can quickly expose new listings.
+  * **Keywords:** These are extracted from best-selling listings. After removing irrelevant terms, they are assigned to new listings. Good keyword management can potentially bring more traffic to a listing.
+
+Amazon operators spend almost all their time on keyword selection and ad adjustments. They select several product categories and then repeatedly list products from the same category with different keywords. For those that perform relatively well (show sales or high impressions), they create better promotional images and videos and use different ads to promote them in a continuous cycle.
+
+**Regrets:** I was very motivated in the first half of my time here. I was quite satisfied with my work in selecting keywords, optimizing title structures, creating attractive product description images, trying different promotional methods, and simplifying tedious workflows. However, in the latter half of the year, I became somewhat distracted, which led to many interesting ideas not being implemented.
+
+## 3\. Thoughts on the Industry
+
+There are two main types of cross-border e-commerce on Amazon: boutique-style (focusing on a few high-quality products) and product seeding. My job was to operate a store using the product seeding model.
+
+The operational logic of product seeding is to list a certain number of white-label (low-price, no-brand, ordinary quality) products every day, filling the Amazon marketplace with a large volume of low-cost product listings. A small number of these listings get noticed by Amazon and buyers, receiving a massive amount of traffic—top-ranking items on high-traffic bestseller lists can sell over a thousand units a day.
+
+The company I joined had good business growth in 2023 and the first half of 2024. However, entering 2025, it has felt much more challenging due to trade frictions and stricter enforcement by Amazon. Based on what I've gathered from the news, it will be considerably more difficult for overseas e-commerce merchants, especially those selling clothing.
+
+White-label products attract foreign consumers with extremely low prices, but various policies are making it increasingly difficult to maintain these low prices. For example, the recent cancellation of the "de minimis" tariff exemption in the U.S. for small parcels from China valued under $800 has a significant impact. A product that previously sold for $10 now needs a price increase of $1-2 just to maintain its profit margin.
+
+No matter the country, there is always a strong appetite for low-priced products. At the same time, consumers will also be dissatisfied with the low quality of these cheap products. So, no matter where you go, it seems everyone wants to have their cake and eat it too.
